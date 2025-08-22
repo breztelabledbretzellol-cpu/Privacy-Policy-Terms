@@ -1,0 +1,17 @@
+Collecte de données
+AutoVideoBot n’exige aucune donnée personnelle en dehors des clés d’accès (tokens OAuth) fournies par TikTok.
+
+Utilisation des données
+
+Les tokens TikTok sont utilisés uniquement pour publier du contenu en votre nom.
+
+Aucune donnée personnelle n’est vendue ou partagée avec des tiers.
+
+Stockage et sécurité
+
+Les tokens peuvent être stockés localement sur le serveur de l’utilisateur.
+
+Les mesures de sécurité standards sont appliquées pour éviter tout accès non autorisé.
+
+Suppression des données
+L’utilisateur peut à tout moment révoquer les accès depuis son compte TikTok.
